@@ -1,61 +1,64 @@
-# TechSkills Learning Plan (v1 — Approved Blueprint)
+# TechSkills Learning Plan (v1 — Living Blueprint)
 
-Status: **ACTIVE BLUEPRINT** — Updated for **1–2 hours/day max, 6 days/week (1 flexible day off)**, hands-on practice, visual/interactive apps, and daily GitHub progress.
+Status: **ACTIVE & FLEXIBLE** — Built for **1–2 hours/day max, 6 days/week (1 flexible day off)**.
+
+> **Living Plan Note:** Nothing here is locked forever. Anytime you want to add a topic, skip something, or change the order, we update this file and keep moving smoothly.
 
 ---
 
-## 1. Core Rules & Learning Workflow
-
-Every study session follows this loop:
+## 1. Core Rules (Keep It Simple, Practical & Fun)
 
 ```mermaid
 flowchart TD
-    S[Start topic from zero<br/>assume no prior knowledge] --> L[1. Theory: clear definitions,<br/>examples, and visual diagrams]
-    L --> T1[2. Your attempt: sketch in Excalidraw<br/>or write rough notes first]
-    T1 --> H[3. Hands-on lab / interactive app:<br/>build, run, test, and break it]
-    H --> T2[4. Critique & fix:<br/>review results together]
-    T2 --> T3[5. Save detailed .md notes,<br/>commands, and lab code step by step]
+    S[Start topic from zero] --> L[1. Short theory: simple words,<br/>real example, and diagram]
+    L --> T1[2. Your turn first:<br/>sketch or write rough idea]
+    T1 --> H[3. Hands-on lab or app:<br/>build, run, test, and break it]
+    H --> T2[4. Check & fix together]
+    T2 --> T3[5. Save simple .md notes<br/>with official source links]
     T3 --> C{End of chapter?}
-    C -->|No| G[Commit & push daily<br/>notes and labs to GitHub]
-    C -->|Yes| M[Create 1 minimized chapter<br/>summary .md for fast recall]
+    C -->|No| G[Push daily work to GitHub]
+    C -->|Yes| M[Make 1 short chapter summary<br/>99-chapter-summary.md]
     M --> T5[Log weekly score + 15-min<br/>soft-skills task]
     T5 --> G
 ```
 
-### Non-Negotiable Rules
-- **Think first, always.** No AI answer until you write your own attempt (even a rough sketch or bullet list).
-- **Theory + Hands-on (practical first).** Every topic starts with clear definitions and visual diagrams, then spends most of the session building, running, testing, or exploring real tools you can use day-to-day.
-- **Beginner-first depth.** Assume zero prior knowledge on every new topic. Explanations use plain English, concrete examples, step-by-step workflows, and diagrams (Mermaid, Excalidraw, or tables).
-- **Build the repo step by step.** Never pre-generate all markdown files upfront. Create folders, `.md` notes, and `labs/` only as we study each topic.
-- **One minimized summary per chapter.** A chapter can have 1, 2, or many detailed `.md` files. At the end of each chapter, we distill everything into a single `99-chapter-summary.md` so you can open it months later and remember everything fast.
-- **Daily GitHub commit loop.** Every study day ends by committing and pushing your new notes, diagrams, and lab code to GitHub (`ashfaq-9393/TechSkills`).
-- **Honest answers.** If something is uncertain or needs verification, I will say "I am not sure" and show how we verify it together.
+### Simple Rules We Follow Every Day
+- **Very simple English always.** Short sentences. Common, everyday words. If we use a hard tech word, we explain it in plain English right away.
+- **Minimum theory, maximum practice.** Keep theory short and clear—only what you need to start. Spend most of your time building, clicking, testing, and seeing things work.
+- **Think first, then ask.** Write your own rough idea or sketch before asking AI for help.
+- **Assume zero knowledge.** We start every new topic from scratch with easy examples and visual diagrams.
+- **Official sources only.** Every fact comes from official docs listed in `SOURCES.md` (with links inside your notes)—never random blogs.
+- **Build folders step by step.** We do **not** create all `.md` files today. We create each folder and file only when we reach that topic.
+- **One short recap per chapter.** At the end of every chapter, we create one short `99-chapter-summary.md` so you can open it months later and remember everything in 5 minutes.
+- **Flexible anytime.** Want to add a new topic or slow down? We adjust the plan right away without stress.
+- **Daily GitHub push.** Every day ends by pushing your new notes and lab files to `ashfaq-9393/TechSkills`.
+- **Honest answers.** If I am not sure about something, I will tell you clearly and check official docs before writing it down.
 
 ---
 
-## 2. Schedule & Weekly Rhythm
+## 2. Daily Time & Weekly Routine
 
-- **Daily time cap:** **1 to 2 hours max per day** (never stuck all day).
-- **Weekly pace:** **6 study days/week** + **1 flexible day off** (Sunday or any day you choose).
-- **Total duration:** **~16 weeks** (milestone-paced: we move forward when you truly understand a chapter, never rushing just to beat a calendar).
+- **Daily limit:** **1 to 2 hours max/day** (never takes your whole day).
+- **Weekly pace:** **6 days/week** + **1 flexible day off** (Sunday or any day you pick).
+- **Speed:** **~16 weeks** total, guided by understanding—not calendar pressure.
 
-### Typical 6-Day Study Week (1–2 hrs/day)
-| Study Day | Focus |
+### Typical 6-Day Week (1–2 hrs/day)
+| Day | What you do |
 |---|---|
-| **Day 1** | Theory from zero + visual diagrams (Excalidraw/Mermaid) + your first attempt |
-| **Days 2–4** | Hands-on lab / interactive app practice (build, test, break, fix) + daily GitHub push |
-| **Day 5** | Edge cases, failure drill, and polishing detailed `.md` notes + GitHub push |
-| **Day 6** | Write `99-chapter-summary.md` + 15-min soft-skills exercise + weekly self-score + push |
-| **1 Day Off** | Flexible rest day (any day of the week) |
+| **Day 1** | Short theory (from zero) + diagram + your first rough attempt |
+| **Days 2–4** | Hands-on coding or interactive app practice + daily GitHub push |
+| **Day 5** | Try breaking things to see what fails + clean up notes + GitHub push |
+| **Day 6** | Write `99-chapter-summary.md` + 15-min soft skills + self-score + push |
+| **1 Day Off** | Full rest day (any day you choose) |
 
 ```mermaid
 gantt
-    title 16-Week Practical Learning Path (6 Days/Week, 1-2 Hrs/Day)
+    title 16-Week Flexible Path (6 Days/Week, 1-2 Hrs/Day)
     dateFormat  YYYY-MM-DD
-    section Foundations
+    section Basics
     Week 0: HTTP, APIs, Python venv, Tools :w0, 2026-12-14, 7d
     section Phase 1: System Design
-    Requirements, DBs, Caching, LB/Queues  :p1, after w0, 28d
+    Design basics, DBs, Cache, Queues      :p1, after w0, 28d
     Project 1: URL Shortener + Analytics   :pr1, after p1, 7d
     section Phase 2: DevOps
     Docker Compose, CI/CD, Grafana, Drills :p2, after pr1, 28d
@@ -65,162 +68,130 @@ gantt
     Project 3: Personal Notes RAG Agent    :pr3, after p3, 14d
 ```
 
-Note: Dates above are placeholders starting Dec 14, 2026; we advance strictly by understanding and completed labs.
+*(Dates are just a rough guide—we move at your speed.)*
 
 ---
 
-## 3. Recommended Interactive Apps & Resources
+## 3. Useful Apps & Tools (For Visual & Fun Learning)
 
-Whenever a topic is conceptual or visual rather than pure coding, we use real tools so you *see* and *remember* how things work:
+When a topic is not just coding, we use real apps so you can *see* and *play* with it:
 
-| Area | Interactive App / Tool | Free Reference Resource | How it helps you remember |
+| What you are learning | App / Tool to use | Free Guide | Why it helps |
 |---|---|---|---|
-| **Architecture Sketching** | **Excalidraw** (web or VS Code ext) | *System Design Primer* (GitHub), *ByteByteGo* diagrams | Drawing boxes & flows by hand builds visual memory fast. |
-| **API & Load Testing** | **Bruno** (or **Postman**), **hey** / **k6** | *MDN HTTP Overview* | Visually fire API requests, inspect headers, and watch latency under traffic. |
-| **Databases & Caching** | **DB Browser for SQLite** / **DBeaver**, **Redis Insight** | *Use The Index, Luke* | Inspect tables, query plans, and watch Redis cache keys & TTLs live. |
-| **DevOps & Monitoring** | **Docker Desktop**, **GitHub Actions**, **Prometheus + Grafana** | *Docker Getting Started* | Visual container logs, live CI/CD runs, and real metric graphs/alerts. |
-| **ML Intuition** | **TensorFlow Playground** (`playground.tensorflow.org`) | *3Blue1Brown Neural Networks* (YouTube) | Tweak layers/data in the browser and *watch* overfitting happen visually. |
-| **Local LLMs, RAG & Agents** | **Ollama** + **Open WebUI**, **Arize Phoenix** (or **Langfuse**) | *Anthropic "Building Effective Agents"*, *DeepLearning.AI* short courses | Run local AI free, test RAG on your `.md` notes, and trace every agent step. |
-| **Anti-Forgetting System** | **Obsidian** (opened on `TechSkills/`) + **Anki** | — | Visual graph of your `.md` notes + spaced-repetition recall from summaries. |
+| **Drawing system diagrams** | **Excalidraw** (web or VS Code) | *System Design Primer* (GitHub) | Drawing boxes and arrows helps your brain remember. |
+| **Testing APIs & traffic** | **Bruno** (or **Postman**), **hey** / **k6** | *MDN HTTP Guide* | Click to send requests and watch speed change under load. |
+| **Viewing Databases & Cache** | **DB Browser for SQLite**, **Redis Insight** | *SQLite & Redis Official Docs* | See your tables and cached keys live with your own eyes. |
+| **Containers & Dashboards** | **Docker Desktop**, **GitHub Actions**, **Grafana** | *Docker Official Docs* | Watch live logs, green/red checks, and real graphs. |
+| **Seeing how ML learns** | **TensorFlow Playground** (website) | *Google ML Crash Course* | Click buttons in your browser to watch ML learn and overfit. |
+| **Running Local AI & Tracing** | **Ollama + Open WebUI**, **Arize Phoenix** | *Anthropic Agents Guide* | Chat with your own `.md` notes free and see every agent step. |
+| **Remembering what you learned** | **Obsidian** (open `TechSkills/` folder) + **Anki** | — | Turns all your `.md` notes into a connected visual map. |
 
 ---
 
-## 4. Detailed Curriculum & Hands-On Labs
+## 4. What We Will Learn (Step by Step)
 
-### Week 0: Foundations Ramp-Up (1 Week)
-Goal: Comfortably run Python environments, local APIs, and your visual/note-taking workflow.
+### Week 0: Starting Basics (1 Week)
+Goal: Run Python safely, build a tiny API, and set up your visual note tools.
 
-| Days | Topic | Hands-on lab / App | Written deliverable |
+| Days | Topic | Hands-on / App | What you save |
 |---|---|---|---|
-| 1–3 | HTTP, REST APIs, JSON, ports, and Python `venv` | Run a tiny Python FastAPI/Flask server locally; hit endpoints using **Bruno**/**Postman** | Plain-English HTTP request/response diagram + commands note |
-| 4–6 | Visual note-taking & Git workflow | Connect **Obsidian** to `TechSkills/`, draw your first diagram in **Excalidraw**, practice commit/push | `99-chapter-summary.md` for Week 0 |
+| 1–3 | How the web works (HTTP, APIs, JSON, ports) + Python `venv` | Run a tiny Python API locally; test it in **Bruno**/**Postman** | Simple HTTP picture + commands note |
+| 4–6 | Notes & Git practice | Open `TechSkills/` in **Obsidian**, draw a test diagram in **Excalidraw**, push to GitHub | `99-chapter-summary.md` |
 
 ---
 
-### Phase 1: System Design (Weeks 1 to 4 + Project 1)
-Goal: Design a system on paper, test its core bottlenecks hands-on, and defend trade-offs.
+### Phase 1: System Design (Weeks 1–4 + Project 1)
+Goal: Design a system simply, test how fast or slow it is, and explain your choices.
 
-| Week | Topic | Hands-on lab / Interactive App | Written deliverable |
+| Week | Topic | Hands-on / App | What you save |
 |---|---|---|---|
-| 1 | Requirements & capacity math (QPS, latency, storage) | Load-test your Week 0 endpoint with **hey** or **k6** and observe p50/p95 latency | 1-page requirements & capacity math sheet |
-| 2 | Databases: SQL vs NoSQL, indexes, trade-offs | Query SQLite and a key-value/NoSQL store; inspect tables & indexes in **DB Browser / DBeaver** | Decision table with 3 concrete trade-offs |
-| 3 | Caching & invalidation (TTL, cache-aside, write-through) | Put local Redis in front of a slow query; watch keys & hits/misses in **Redis Insight** and trigger a stale-cache bug | Cache layer diagram + failure case note |
-| 4 | Load balancers, rate limiting & async queues | Run 2 local API instances behind Nginx/Caddy or a Python proxy; add a simple rate limiter & background task queue | Architecture sketch in **Excalidraw** + `99-chapter-summary.md` |
+| 1 | Planning size & speed (users, requests/sec, response time) | Hit your Week 0 API with **hey** or **k6** and watch response time | 1-page planning & math note |
+| 2 | Databases: SQL vs NoSQL (when to use which) | Run queries on SQLite and a key-value store; view tables in **DB Browser** | Simple comparison table (3 trade-offs) |
+| 3 | Caching (saving answers for speed + when data gets old) | Add local Redis in front of a slow query; watch keys in **Redis Insight** | Cache diagram + one bug example |
+| 4 | Load balancers, rate limits & background queues | Run 2 local API copies behind a proxy; test a simple rate limit & task queue | **Excalidraw** diagram + `99-chapter-summary.md` |
 
-**5-Part ADR Template (used for designs and Project 1):**
+**5-Step Design Template (used in Project 1):**
 
 ```mermaid
 flowchart LR
-    A[1. Requirements<br/>latency, throughput,<br/>consistency] --> B[2. Capacity<br/>estimates]
-    B --> C[3. High-level<br/>diagram]
-    C --> D[4. Deep dive &<br/>bottlenecks]
-    D --> E[5. Trade-offs &<br/>failure modes]
+    A[1. What it must do<br/>and how fast] --> B[2. Size & traffic<br/>rough math]
+    B --> C[3. Simple box<br/>diagram]
+    C --> D[4. Where it can<br/>slow down]
+    D --> E[5. Choices made<br/>& what can break]
 ```
 
-#### Milestone Project 1 (Week 5 Sprint): **URL Shortener + Analytics API**
-- **Built after Phase 1 foundations.**
-- **What it highlights:** Requirements & capacity math, SQL vs NoSQL schema choice, Redis cache hit/miss + invalidation, rate limiting, load-test results, and a full 5-part ADR in `README.md`.
+#### Project 1 (Week 5): **URL Shortener + Click Stats API**
+- **What it shows:** Speed/size math, SQL vs NoSQL choice, Redis cache + expiry, rate limiting, load test proof, and a clear `README.md`.
 
 ---
 
-### Phase 2: DevOps & Containers (Weeks 6 to 9 + Project 2)
-Goal: Package multi-container apps, automate tests with CI/CD, monitor metrics/logs, and debug failures.
+### Phase 2: DevOps & Containers (Weeks 6–9 + Project 2)
+Goal: Pack an app cleanly, auto-test it on GitHub, watch live graphs, and fix broken apps.
 
-| Week | Topic | Hands-on lab / Interactive App | Written deliverable |
+| Week | Topic | Hands-on / App | What you save |
 |---|---|---|---|
-| 6 | Docker & **Docker Compose** (images, volumes, multi-container) | Write a `Dockerfile` + `docker-compose.yml` (API + DB + Redis); inspect logs & stats in **Docker Desktop** | Annotated `Dockerfile` + Compose diagram |
-| 7 | CI/CD pipelines (build, lint, test, push) | Build a **GitHub Actions** workflow that runs automated tests and builds your image on every push | Working `.github/workflows/` file + stage diagram |
-| 8 | Monitoring: structured logs, metrics & alerts | Wire up **Prometheus + Grafana** (via Docker Compose) to watch request rate, errors, and latency + trigger a test alert | Dashboard screenshot + 3 alert rules & why each exists |
-| 9 | Live incident drill (break & fix) | Break a running container stack on purpose (bad env var, port conflict, DB down) and diagnose via logs & Grafana | 1-page incident postmortem + `99-chapter-summary.md` |
+| 6 | Docker & **Docker Compose** (running app + DB + cache together) | Write a `Dockerfile` + `docker-compose.yml`; view logs in **Docker Desktop** | Simple `Dockerfile` + Compose diagram |
+| 7 | Auto-testing (CI/CD with **GitHub Actions**) | Add a workflow that runs tests automatically every time you `git push` | `.github/workflows/` file + stage diagram |
+| 8 | Watching your app (logs, metrics & alerts) | Run **Prometheus + Grafana** locally to watch traffic & trigger an alert | Dashboard screenshot + 3 alert notes |
+| 9 | Fix-it drill (something breaks, you find why) | Break a running container on purpose and fix it using logs & Grafana | 1-page incident note + `99-chapter-summary.md` |
 
-```mermaid
-flowchart LR
-    Code[Code commit] --> Build[GitHub Actions: Build & Test]
-    Build --> Compose[Docker Compose: Run Stack]
-    Compose --> Watch[Prometheus & Grafana]
-    Watch -->|alert| Fix[Diagnose Logs & Fix]
-    Fix --> Code
-```
-
-#### Milestone Project 2 (Week 10 Sprint): **Production-Ready Containerized Service**
-- **Built after Phase 2 foundations** (upgrades Project 1).
-- **What it highlights:** Multi-container `docker-compose.yml` (API + DB + Redis), automated GitHub Actions CI/CD pipeline, structured JSON logs, Prometheus/Grafana dashboard + alert rules, and an incident runbook in `README.md`.
+#### Project 2 (Week 10): **Containerized Service with Auto-Tests & Graphs**
+- **Upgrades Project 1.**
+- **What it shows:** Multi-container setup (Docker Compose), automatic GitHub Actions tests, live Prometheus/Grafana dashboard, and a troubleshooting guide in `README.md`.
 
 ---
 
-### Phase 3: ML Foundations, Modern RAG & Agentic AI (Weeks 11 to 14 + Project 3)
-Goal: Understand ML intuitively, build a grounded hybrid RAG system, orchestrate safe tool-calling agents, and measure quality with real evals.
+### Phase 3: ML Basics, Modern RAG & Agents (Weeks 11–14 + Project 3)
+Goal: Understand ML simply, build an AI that answers from your own notes, build a safe agent, and test if it actually works.
 
-| Week | Topic | Hands-on lab / Interactive App | Written deliverable |
+| Week | Topic | Hands-on / App | What you save |
 |---|---|---|---|
-| 11 | ML basics: features, train/test split, overfitting | Experiment visually in **TensorFlow Playground**, then train & intentionally overfit/fix a tiny `scikit-learn` model in Python | ML workflow diagram + overfitting fix note |
-| 12 | Modern **Hybrid RAG** (chunking, embeddings + BM25, citations) | Run **Ollama + Open WebUI** on your `.md` notes, then build a Python RAG script (Chroma/Qdrant + hybrid search + source citations) | RAG flow diagram + chunking failure case |
-| 13 | **Agentic AI** (structured tool calling, **MCP**, state, stop rules) | Build a Python agent with 2 tools, a max-steps stop rule, and human-in-the-loop check; trace every step in **Arize Phoenix** / **Langfuse** | Agent loop diagram + safety/stop rules note |
-| 14 | **AI Evaluation** (retrieval quality + LLM-as-judge) | Write an automated eval script over 10–15 test questions measuring retrieval recall + answer accuracy & citations | Eval scorecard + `99-chapter-summary.md` |
+| 11 | ML basics (training, testing, overfitting) | Play in **TensorFlow Playground**, then run a tiny Python `scikit-learn` script | Simple ML flow diagram + test notes |
+| 12 | Modern **Hybrid RAG** (search by meaning + exact words + source links) | Try **Ollama + Open WebUI** on your `.md` notes, then build a Python RAG script | RAG diagram + bad-chunk bug example |
+| 13 | **AI Agents** (giving AI tools, **MCP**, and stop rules) | Build a tiny Python agent with 2 tools + a max-steps limit; view steps in **Arize Phoenix** | Agent loop diagram + safety rules note |
+| 14 | **Testing AI** (checking if answers & sources are right) | Run a Python test script over 10–15 questions and check pass/fail scores | Scorecard + `99-chapter-summary.md` |
 
-```mermaid
-flowchart LR
-    Q[User Question] --> H[Hybrid Retrieve<br/>BM25 + Vector]
-    H --> A[Agent Loop<br/>Tools + MCP + Stop Rule]
-    A --> C[Grounded Answer<br/>with Citations]
-    C --> E[Automated Eval<br/>Retrieval + Accuracy]
-```
-
-#### Milestone Project 3 (Weeks 15–16 Sprint): **Personal Tech-Notes RAG & Agent Assistant**
-- **Built after Phase 3 foundations** (combines all 3 phases!).
-- **What it highlights:** Indexes *your own* `TechSkills/` `.md` notes and `99-chapter-summary.md` files, uses Hybrid RAG + citations, a tool-calling agent with strict stop rules, traced in Phoenix/Langfuse, scored by an automated eval suite, and packaged with Docker Compose + GitHub Actions CI.
+#### Project 3 (Weeks 15–16): **Your Own Tech-Notes AI Assistant**
+- **Combines all 3 phases.**
+- **What it shows:** Reads *your own* `TechSkills/` `.md` notes and chapter summaries, answers with real source links (Hybrid RAG), uses tools safely with stop rules, shows traces in Phoenix, passes an automated test suite, and runs inside Docker with GitHub Actions!
 
 ---
 
-### Soft-Skills Track (Separate, 15 Minutes/Week on Day 6)
-Stored separately in `soft-skills/` so technical chapters stay clean:
-- **Weekly:** Write a 3-sentence standup update or 5-minute plain-English explanation of what you built this week.
-- **End of each phase:** Record or write a 10-minute architecture walkthrough defending your project's trade-offs against a skeptical reviewer.
+### Soft Skills (15 Minutes/Week on Day 6)
+Saved separately in `soft-skills/`:
+- **Every week:** Explain what you built this week in 3 simple sentences.
+- **After each project:** Practice a 5-minute plain-English walkthrough of your project.
 
 ---
 
-## 5. Progress Tracking (Anti-Forgetting & Thinking Check)
+## 5. Weekly Check (Are You Improving?)
 
-Each week (Day 6), score yourself **1 to 5** in `progress/weekly-scores.md`:
+Every Day 6, give yourself a score from **1 to 5** in `progress/weekly-scores.md`:
 
-| Skill | Week 1 | Week 5 | Week 10 | Week 16 |
+| Check | Week 1 | Week 5 | Week 10 | Week 16 |
 |---|---|---|---|---|
-| I wrote my own attempt before asking AI | | | | |
-| I built/tested the hands-on lab myself | | | | |
-| I explained a trade-off without looking at notes | | | | |
-| I diagnosed a failure case on my own | | | | |
-| My `99-chapter-summary.md` lets me recall the week in 5 mins | | | | |
-
-If **"I wrote my own attempt first"** stays low, we slow down and adjust—we never skip the rule.
+| I tried writing my own idea before asking AI | | | | |
+| I ran and tested the hands-on lab myself | | | | |
+| I can explain one choice in simple words without notes | | | | |
+| I found and fixed one problem myself | | | | |
+| My `99-chapter-summary.md` helps me recall fast | | | | |
 
 ---
 
-## 6. Repository Layout (Built Step by Step)
+## 6. Folder Structure (Created Step by Step)
 
-Folders and `.md` files are **never** pre-generated upfront. They are created one by one as we learn:
+We create folders **only when we start them**:
 
 ```
 TechSkills/
-  learning-plan-v1.md               # This living blueprint
+  learning-plan-v1.md               # This flexible plan
+  SOURCES.md                        # Approved official websites list
   00-foundations/                   # Created in Week 0
-    01-http-and-apis.md
-    labs/
-    99-chapter-summary.md
   phase-1-system-design/            # Created step by step in Weeks 1–4
-    01-requirements-and-math/
-      01-what-is-system-design.md
-      labs/
-      99-chapter-summary.md
-    02-databases/
-    03-caching/
-    04-load-balancing-and-queues/
   phase-2-devops/                   # Created step by step in Weeks 6–9
   phase-3-ml-rag-agents/            # Created step by step in Weeks 11–14
-  projects/                         # Created during project sprints
-    01-url-shortener-api/
-    02-devops-service/
-    03-notes-rag-agent/
-  soft-skills/                      # 15-min/week communication practice
+  projects/                         # Created during project weeks
+  soft-skills/                      # 15-min/week plain-English practice
   progress/
-    weekly-scores.md                # Weekly self-scores
+    weekly-scores.md                # Your weekly 1–5 scores
 ```
