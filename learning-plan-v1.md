@@ -1,6 +1,6 @@
 # TechSkills Learning Plan (v1 — Living Blueprint)
 
-Status: **ACTIVE & FLEXIBLE** — Built for **1–2 hours/day max, 6 days/week (1 flexible day off)**.
+Status: **ACTIVE & FLEXIBLE** — Built for **1 hour/day, 6 days/week (1 flexible day off)**.
 
 > **Living Plan Note:** Nothing here is locked forever. Anytime you want to add a topic, skip something, or change the order, we update this file and keep moving smoothly.
 
@@ -18,7 +18,7 @@ flowchart TD
     T3 --> C{End of chapter?}
     C -->|No| G[Push daily work to GitHub]
     C -->|Yes| M[Make 1 short chapter summary<br/>99-chapter-summary.md]
-    M --> T5[Log weekly score + 15-min<br/>soft-skills task]
+    M --> T5[Log weekly score]
     T5 --> G
 ```
 
@@ -38,22 +38,22 @@ flowchart TD
 
 ## 2. Daily Time & Weekly Routine
 
-- **Daily limit:** **1 to 2 hours max/day** (never takes your whole day).
+- **Daily limit:** **1 hour/day** (6 hours/week total — never takes your whole day).
 - **Weekly pace:** **6 days/week** + **1 flexible day off** (Sunday or any day you pick).
-- **Speed:** **~16 weeks** total, guided by understanding—not calendar pressure.
+- **Speed:** **~16–18 weeks** total, guided by understanding—not calendar pressure (every session is sized for 1 focused hour).
 
-### Typical 6-Day Week (1–2 hrs/day)
+### Typical 6-Day Week (1 hr/day)
 | Day | What you do |
 |---|---|
 | **Day 1** | Short theory (from zero) + diagram + your first rough attempt |
 | **Days 2–4** | Hands-on coding or interactive app practice + daily GitHub push |
 | **Day 5** | Try breaking things to see what fails + clean up notes + GitHub push |
-| **Day 6** | Write `99-chapter-summary.md` + 15-min soft skills + self-score + push |
+| **Day 6** | Write `99-chapter-summary.md` + weekly self-score + push |
 | **1 Day Off** | Full rest day (any day you choose) |
 
 ```mermaid
 gantt
-    title 16-Week Flexible Path (6 Days/Week, 1-2 Hrs/Day)
+    title Flexible Path (6 Days/Week, 1 Hr/Day)
     dateFormat  YYYY-MM-DD
     section Basics
     Week 0: HTTP, APIs, Python venv, Tools :w0, 2026-12-14, 7d
@@ -157,13 +157,6 @@ Goal: Understand ML simply, build an AI that answers from your own notes, build 
 
 ---
 
-### Soft Skills (15 Minutes/Week on Day 6)
-Saved separately in `soft-skills/`:
-- **Every week:** Explain what you built this week in 3 simple sentences.
-- **After each project:** Practice a 5-minute plain-English walkthrough of your project.
-
----
-
 ## 5. Weekly Check (Are You Improving?)
 
 Every Day 6, give yourself a score from **1 to 5** in `progress/weekly-scores.md`:
@@ -191,7 +184,6 @@ TechSkills/
   phase-2-devops/                   # Created step by step in Weeks 6–9
   phase-3-ml-rag-agents/            # Created step by step in Weeks 11–14
   projects/                         # Created during project weeks
-  soft-skills/                      # 15-min/week plain-English practice
   progress/
     weekly-scores.md                # Your weekly 1–5 scores
 ```
