@@ -28,6 +28,7 @@ flowchart TD
 - **Think first, then ask.** Write your own rough idea or sketch before asking AI for help.
 - **Assume zero knowledge.** We start every new topic from scratch with easy examples and visual diagrams.
 - **Official sources only.** Every fact comes from official docs listed in `SOURCES.md` (with links inside your notes)—never random blogs.
+- **Language split by phase.** We use **C++** for Foundations, System Design (Phase 1), and DevOps (Phase 2), and switch to **Python** for ML, RAG & Agentic AI (Phase 3).
 - **Build folders step by step.** We do **not** create all `.md` files today. We create each folder and file only when we reach that topic.
 - **One short recap per chapter.** At the end of every chapter, we create one short `99-chapter-summary.md` so you can open it months later and remember everything in 5 minutes.
 - **Flexible anytime.** Want to add a new topic or slow down? We adjust the plan right away without stress.
@@ -56,7 +57,7 @@ gantt
     title Flexible Path (6 Days/Week, 1 Hr/Day)
     dateFormat  YYYY-MM-DD
     section Basics
-    Week 0: HTTP, APIs, Python venv, Tools :w0, 2026-12-14, 7d
+    Week 0: HTTP, C++ APIs, Bruno, Tools  :w0, 2026-12-14, 7d
     section Phase 1: System Design
     Design basics, DBs, Cache, Queues      :p1, after w0, 28d
     Project 1: URL Shortener + Analytics   :pr1, after p1, 7d
@@ -91,11 +92,12 @@ When a topic is not just coding, we use real apps so you can *see* and *play* wi
 ## 4. What We Will Learn (Step by Step)
 
 ### Week 0: Starting Basics (1 Week)
-Goal: Run Python safely, build a tiny API, and set up your visual note tools.
+Goal: Run C++ APIs cleanly, test them with Bruno, and set up your visual note tools.
 
 | Days | Topic | Hands-on / App | What you save |
 |---|---|---|---|
-| 1–3 | How the web works (HTTP, APIs, JSON, ports) + Python `venv` | Run a tiny Python API locally; test it in **Bruno**/**Postman** | Simple HTTP picture + commands note |
+| 1 | How the web works (HTTP, APIs, JSON, ports) | Run a tiny Python HTTP server locally | Simple HTTP picture + Day 1 lab |
+| 2–3 | **C++ APIs** (`g++`, `cpp-httplib`, `nlohmann/json`) | Compile & run a tiny C++ REST API (`GET`/`POST`); test in **Bruno** | C++ API code + compile/run notes |
 | 4–6 | Notes & Git practice | Open `TechSkills/` in **Obsidian**, draw a test diagram in **Excalidraw**, push to GitHub | `99-chapter-summary.md` |
 
 ---
@@ -105,10 +107,10 @@ Goal: Design a system simply, test how fast or slow it is, and explain your choi
 
 | Week | Topic | Hands-on / App | What you save |
 |---|---|---|---|
-| 1 | Planning size & speed (users, requests/sec, response time) | Hit your Week 0 API with **hey** or **k6** and watch response time | 1-page planning & math note |
-| 2 | Databases: SQL vs NoSQL (when to use which) | Run queries on SQLite and a key-value store; view tables in **DB Browser** | Simple comparison table (3 trade-offs) |
+| 1 | Planning size & speed (users, requests/sec, response time) | Hit your Week 0 C++ API with **hey** or **k6** and watch response time | 1-page planning & math note |
+| 2 | Databases: SQL vs NoSQL (when to use which) | Query SQLite and a key-value store; view tables in **DB Browser** | Simple comparison table (3 trade-offs) |
 | 3 | Caching (saving answers for speed + when data gets old) | Add local Redis in front of a slow query; watch keys in **Redis Insight** | Cache diagram + one bug example |
-| 4 | Load balancers, rate limits & background queues | Run 2 local API copies behind a proxy; test a simple rate limit & task queue | **Excalidraw** diagram + `99-chapter-summary.md` |
+| 4 | Load balancers, rate limits & background queues | Run 2 local C++ API copies behind a proxy; test a simple rate limit & task queue | **Excalidraw** diagram + `99-chapter-summary.md` |
 
 **5-Step Design Template (used in Project 1):**
 

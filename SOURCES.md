@@ -17,12 +17,15 @@ Every time we add a new topic or a tool updates, we check the official site live
 
 ## 2. Approved Official Sources
 
-### Week 0: Basics (HTTP, APIs, Python, Git, VS Code)
+### Week 0: Basics (HTTP, APIs, C++, Python, Git, VS Code)
 | Topic | Official Source | Link | Last Checked |
 |---|---|---|---|
 | HTTP & Web basics | MDN Web Docs | https://developer.mozilla.org/en-US/docs/Web/HTTP | 2026-12-11 |
-| Python | Python Official Docs | https://docs.python.org/3/ | 2026-12-11 |
-| FastAPI | FastAPI Official Docs | https://fastapi.tiangolo.com/ | 2026-12-11 |
+| C++ Language & STL | cppreference | https://en.cppreference.com/w/Main_Page | 2026-12-13 |
+| C++ HTTP Library | cpp-httplib (GitHub) | https://github.com/yhirose/cpp-httplib | 2026-12-13 |
+| C++ JSON Library | nlohmann/json Docs | https://json.nlohmann.me/ | 2026-12-13 |
+| API Testing App | Bruno Official Docs | https://docs.usebruno.com | 2026-12-13 |
+| Python (for Day 1 & Phase 3) | Python Official Docs | https://docs.python.org/3/ | 2026-12-11 |
 | Git | Git Official Docs | https://git-scm.com/doc | 2026-12-11 |
 | GitHub & GitHub Actions | GitHub Docs | https://docs.github.com/ | 2026-12-11 |
 | VS Code | VS Code Docs | https://code.visualstudio.com/docs | 2026-12-11 |

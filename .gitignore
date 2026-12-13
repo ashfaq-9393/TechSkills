@@ -1,0 +1,16 @@
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# C++ compiled binaries & build folders
+*.exe
+*.o
+*.obj
+*.out
+build/
+
+# Secrets and local environment files
+.env
+*.local
