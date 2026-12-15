@@ -258,3 +258,7 @@ for (const auto& note : notes_db) {
 3. Run `.\00-foundations\labs\day2_cpp_api.exe` and test **`GET http://localhost:8000/notes/count`** and **`GET http://localhost:8000/notes/done`** in **Bruno**!
 4. Add a new note with `POST /notes` (`"done": true`), then check `/notes/count` and `/notes/done` again!
 
+---
+
+Previous: [Lesson 1 — How the Web Works](01-http-and-apis.md) · Next: [Lesson 3 — Full CRUD API](03-crud-and-path-params.md)
+

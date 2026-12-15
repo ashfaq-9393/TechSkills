@@ -102,3 +102,7 @@ Open [`day3_crud_api.cpp`](labs/day3_crud_api.cpp) and find `// TODO (Your Turn)
   - 
 - *What happened when you tested `GET /notes/abc` (non-number ID)?*
   - 
+
+---
+
+Previous: [Lesson 2 — C++ API & Bruno](02-cpp-api-and-bruno.md) · Next: [Lesson 4 — Obsidian & Excalidraw](04-obsidian-and-excalidraw.md)

@@ -133,3 +133,6 @@ Press **`Ctrl + C`** in the PowerShell window when you are done.
 
 - *Did the JSON look clean in your browser?*
     - YES
+      
+
+Next: [Lesson 2 — C++ API & Bruno](02-cpp-api-and-bruno.md)

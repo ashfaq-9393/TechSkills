@@ -29,6 +29,8 @@ Every time we add a new topic or a tool updates, we check the official site live
 | Git | Git Official Docs | https://git-scm.com/doc | 2026-12-11 |
 | GitHub & GitHub Actions | GitHub Docs | https://docs.github.com/ | 2026-12-11 |
 | VS Code | VS Code Docs | https://code.visualstudio.com/docs | 2026-12-11 |
+| Obsidian | Obsidian Official Help | https://help.obsidian.md/ | 2026-12-15 |
+| Excalidraw | Excalidraw Official Docs | https://docs.excalidraw.com | 2026-12-15 |
 
 ### Phase 1: System Design
 | Topic | Official Source | Link | Last Checked |
